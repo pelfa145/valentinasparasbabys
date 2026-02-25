@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How Well Do You Know Me?</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="gifContainer"></div>
+
+<div class="container">
+    <!-- TITLE -->
+    <div id="titlePage">
+        <h1>How Well Do You Know Me???</h1>
+        <p>Hinay hinayi lang hawhhawhawhwah mubo raraba ni</p>
+        <button onclick="startQuiz()">Start</button>
+    </div>
+
+    <!-- Q1 -->
+    <div class="question hidden" id="q1">
+        <h2>Whats my favorite food?</h2>
+        <button onclick="checkAnswer(1,'A')">A. Ikaw 😉</button>
+        <button onclick="checkAnswer(1,'B')">B. Chichirya</button>
+        <button onclick="checkAnswer(1,'C')">C. Frozen Pizza</button>
+        <button onclick="checkAnswer(1,'D')">D. Fried Foods</button>
+        <div class="feedback" id="f1"></div>
+    </div>
+
+    <!-- Q2 -->
+    <div class="question hidden" id="q2">
+        <h2>When did we meet?</h2>
+        <p><small>(first chat as muse & pres)</small></p>
+        <button onclick="checkAnswer(2,'A')">A. 2nd Quarter Grade 9</button>
+        <button onclick="checkAnswer(2,'B')">B. 1st Quarter Grade 9</button>
+        <button onclick="checkAnswer(2,'C')">C. 3rd Quarter Grade 10</button>
+        <button onclick="checkAnswer(2,'D')">D. 3rd Quarter Grade 9</button>
+        <div class="feedback" id="f2"></div>
+    </div>
+
+    <!-- Q3 -->
+    <div class="question hidden" id="q3">
+        <h2>Favorite subject nako?</h2>
+        <button onclick="checkAnswer(3,'A')">A. Anything computer related</button>
+        <button onclick="checkAnswer(3,'B')">B. English</button>
+        <button onclick="checkAnswer(3,'C')">C. Chemistry</button>
+        <button onclick="checkAnswer(3,'D')">D. Math 🤮</button>
+        <div class="feedback" id="f3"></div>
+    </div>
+
+    <!-- Q4 -->
+    <div class="question hidden" id="q4">
+        <h2>Favorite game (karon)</h2>
+        <button onclick="checkAnswer(4,'A')">A. Minecraft</button>
+        <button onclick="checkAnswer(4,'B')">B. VALORANT</button>
+        <button onclick="checkAnswer(4,'C')">C. Left 4 Dead 2</button>
+        <button onclick="checkAnswer(4,'D')">D. Silent Hill f</button>
+        <div class="feedback" id="f4"></div>
+    </div>
+
+    <!-- PRE LAST -->
+    <div class="question hidden" id="preLast">
+        <h2>THE LAST QUESTION</h2>
+        <button onclick="proceedToLetter()">im ready hwahawhaw</button>
+        <button onclick="notReady()">wala pa wait</button>
+        <div class="feedback" id="fPre"></div>
+    </div>
+
+    <!-- LETTER -->
+    <div class="question hidden" id="letter">
+        <div class="letter-content">
+            <img src="cat-blush.gif" alt="Blushy Cat" style="width: 100px; margin-bottom: 10px;">
+            <h2>A little note for you...</h2>
+            <p class="romantic-text" id="letterText"></p>
+        </div>
+        <button onclick="proceedToFinal()">im ready hwahawhaw ❤️</button>
+        <button onclick="notReadyLetter()">wala pa wait</button>
+        <div class="feedback" id="fLetter"></div>
+    </div>
+
+    <!-- FINAL -->
+    <div class="question hidden" id="q5">
+        <h2>Last Question...</h2>
+        <p>Will you be my Valentines? ❤️</p>
+        <button onclick="yesEnding()">A. Yes</button>
+        <button onclick="yesEnding()">B. Yes</button>
+        <button onclick="yesEnding()">C. Yes</button>
+        <button onclick="yesEnding()">D. Yes</button>
+        <button id="noBtn">E. No</button>
+        <div id="loveMessage"></div>
+    </div>
+
+</div>
+
+<audio id="startAudio" src="muhehehehe.mp3" preload="auto"></audio>
+<audio id="bgMusic" src="music.mp3" autoplay loop preload="auto"></audio>
+<audio id="correctAudio" src="yippee-tbh.mp3" preload="auto"></audio>
+<audio id="wrongAudio" src="baby-laughing-meme.mp3" preload="auto"></audio>
+<audio id="yesAudio" src="yeyeye.mp3" preload="auto"></audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
